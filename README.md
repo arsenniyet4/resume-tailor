@@ -30,7 +30,26 @@ Work in progress. The MVP is under active development.
 Requirements: JDK 25, Docker.
 
 ```bash
+# 1. Create your local config (database credentials for Docker Compose and the app)
+cp .env.example .env
+
+# 2. Start PostgreSQL in Docker
+docker compose up -d
+
+# 3. Start the app (http://localhost:8080)
 ./mvnw spring-boot:run
 ```
 
-*Local database setup coming soon.*
+Check that it is running:
+
+```bash
+curl localhost:8080/actuator/health   # {"status":"UP"}
+```
+
+Run the tests (Docker must be running; Testcontainers starts a throwaway PostgreSQL):
+
+```bash
+./mvnw test
+```
+
+Stop the database with `docker compose stop` (data is kept) or `docker compose down -v` (deletes all local data).
