@@ -23,7 +23,7 @@ Work in progress. The MVP is under active development.
 - **PDF:** OpenHTMLtoPDF
 - **Frontend:** React, TypeScript, Vite, Tailwind
 - **Testing:** JUnit 5, MockMvc, Testcontainers
-- **CI/CD & hosting:** GitHub Actions, Google Cloud Run, Neon
+- **CI/CD & hosting:** GitHub Actions, AWS EC2, Docker Compose
 
 ## Running locally
 
