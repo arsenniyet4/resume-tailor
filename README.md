@@ -1,5 +1,7 @@
 # Resume Tailor
 
+[![CI](https://github.com/arsenniyet4/resume-tailor/actions/workflows/ci.yml/badge.svg)](https://github.com/arsenniyet4/resume-tailor/actions/workflows/ci.yml)
+
 A web app that tailors your resume to a specific job posting.
 
 You fill in your profile once: education, projects with bullet points and tags, skills, and a few summary variants. Then you paste a job description and get a one-page, ATS-friendly PDF built from the parts of your profile that best match the posting.
